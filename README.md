@@ -10,12 +10,19 @@ because someone has to make sure it actually runs.
 ## Stack
 
 **Backend**: NestJS, Node.js, TypeScript, .NET/ASP.NET Core, Python
+
 **Frontend**: React, Next.js
+
 **Mobile**: React Native (Android & iOS)
+
 **Data**: PostgreSQL, SQL Server
+
 **Infra & DevOps**: Docker, Kubernetes, NGINX, Debian, Hetzner,
+
 Cloudflare, Vercel, GitHub Actions, Codecov
+
 **Web3**: Solana, Arbitrum
+
 **Also**: Figma, AI-assisted workflows (Claude, Cursor)
 
 ## How I work
