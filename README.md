@@ -17,9 +17,7 @@ because someone has to make sure it actually runs.
 
 **Data**: PostgreSQL, SQL Server
 
-**Infra & DevOps**: Docker, Kubernetes, NGINX, Debian, Hetzner,
-
-Cloudflare, Vercel, GitHub Actions, Codecov
+**Infra & DevOps**: Docker, Kubernetes, NGINX, Debian, Hetzner, Cloudflare, Vercel, GitHub Actions, Codecov
 
 **Web3**: Solana, Arbitrum
 
@@ -27,12 +25,9 @@ Cloudflare, Vercel, GitHub Actions, Codecov
 
 ## How I work
 
-- I own things end-to-end: API design, database schema, deployment,
-  monitoring, if it breaks at 2 AM, I want to be able to fix it.
-- I've switched stacks mid-career and would do it again. Tools are
-  temporary; fundamentals aren't.
-- CI, tests, and coverage aren't bureaucracy: they're how a team
-  moves fast without fear.
+- I own things end-to-end: API design, database schema, deployment, monitoring, if it breaks at 2 AM, I want to be able to fix it.
+- I've switched stacks mid-career and would do it again. Tools are temporary; fundamentals aren't.
+- CI, tests, and coverage aren't bureaucracy: they're how a team moves fast without fear.
 
 ## Contact
 
